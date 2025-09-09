@@ -1,0 +1,11 @@
+<html>
+<head>
+  <title>UM SITE QUALQUER!</title>
+</head>
+<body>
+ <h1> Tudo que está na pagina/h1>
+<p>Aproveite</p>
+<button>Clique no botão do Vitor quando quiser!</button>
+</body>
+
+</html>
